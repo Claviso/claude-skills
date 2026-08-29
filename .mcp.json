@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "authoredup": {
+      "type": "http",
+      "url": "https://backend.authoredup.com/mcp"
+    }
+  }
+}
